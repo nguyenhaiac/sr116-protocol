@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+capture-*.tsv
+capture-*.wav
+*.wav
+*.opusraw
+health-*/
+live-*/
+*.preview.wav
